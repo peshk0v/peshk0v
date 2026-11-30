@@ -1,5 +1,5 @@
 {
- "key": "cdc341b0",
+ "key": "1e5d157b",
  "stars": 50,
  "contributions": 373,
  "repos": 7,
@@ -97,9 +97,13 @@
    {
     "c": 0,
     "day": 29,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 30,
     "today": true
    },
-   null,
    null,
    null,
    null,
@@ -108,7 +112,7 @@
   ]
  ],
  "streak": {
-  "current": 1,
+  "current": 0,
   "longest": 11
  },
  "pins": [
