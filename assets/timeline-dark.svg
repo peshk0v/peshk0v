@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="840" height="352" viewBox="0 0 840 352" role="img" aria-label="Путь"><title>Путь</title><style>text{font-family:'JetBrains Mono','Cascadia Mono','SFMono-Regular',Consolas,'Courier New',monospace}
+.up{animation:up .8s cubic-bezier(.05,.7,.1,1) both}
+.pop{animation:pop .5s cubic-bezier(.2,0,0,1) both}
+.fade{animation:fade .9s ease both}
+.fade-up{animation:fadeUp .9s cubic-bezier(.2,0,0,1) both}
+.grow{transform-box:fill-box;transform-origin:left center;animation:grow 1.1s cubic-bezier(.2,0,0,1) both}
+.grow-y{transform-box:fill-box;transform-origin:center bottom;animation:growY .9s cubic-bezier(.2,0,0,1) both}
+.wght{animation:wght 1.6s cubic-bezier(.2,0,0,1) .2s both}
+.spin{transform-box:fill-box;transform-origin:center;animation:spin 48s linear infinite}
+.spin-r{transform-box:fill-box;transform-origin:center;animation:spin 34s linear infinite reverse}
+.pulse{transform-box:fill-box;transform-origin:center;animation:pulse 3.6s ease-in-out infinite}
+.breathe{animation:breathe 2.4s ease-in-out infinite}
+.float{transform-box:fill-box;transform-origin:center;animation:float 6s ease-in-out infinite}
+.wave{animation:wave 2.4s linear infinite}
+.slide{animation:slide 3.2s cubic-bezier(.4,0,.2,1) infinite alternate}
+.blink{animation:blink 1s step-end infinite}
+@keyframes blink{50%{opacity:0}}
+@keyframes up{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+@keyframes fadeUp{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+@keyframes pop{from{opacity:0;transform:scale(.94)}to{opacity:1;transform:scale(1)}}
+@keyframes fade{from{opacity:0}to{opacity:1}}
+@keyframes grow{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+@keyframes growY{from{transform:scaleY(0)}to{transform:scaleY(1)}}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:.62}}
+@keyframes breathe{0%,100%{opacity:1}50%{opacity:.28}}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-4px)}}
+@keyframes wght{from{font-variation-settings:'ROND' 100,'wght' 400}to{font-variation-settings:'ROND' 100,'wght' 760}}
+@keyframes wave{from{transform:translateX(0)}to{transform:translateX(-48px)}}
+@keyframes slide{from{transform:translateX(0)}to{transform:translateX(10px)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style><defs><pattern id="crtPaper" width="4" height="4" patternUnits="userSpaceOnUse"><rect width="4" height="4" fill="#0D100F"/><rect width="4" height="1" fill="#e8d9d6" opacity="0.1"/></pattern><linearGradient id="crtBeam" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#eb7074" stop-opacity="0"/><stop offset=".5" stop-color="#eb7074" stop-opacity="0.2"/><stop offset="1" stop-color="#eb7074" stop-opacity="0"/></linearGradient></defs><rect x="0" y="0" width="840" height="352" rx="0" fill="url(#crtPaper)"/><rect x="0.5" y="0.5" width="839" height="351" rx="0" fill="none" stroke="#99494b" stroke-width="1"/><path class="pop" style="animation-delay:0.00s" d="M30 28 H66 V64 H30 Z" fill="#421f20"/><g class="pop" style="animation-delay:0.05s"><path d="M477-120q-142 0-243.5-95.5T121-451q-1-12 7.5-21t21.5-9q12 0 20.5 8.5T181-451q11 115 95 193t201 78q127 0 215-89t88-216q0-124-89-209.5T477-780q-68 0-127.5 31T246-667h75q13 0 21.5 8.5T351-637q0 13-8.5 21.5T321-607H172q-13 0-21.5-8.5T142-637v-148q0-13 8.5-21.5T172-815q13 0 21.5 8.5T202-785v76q52-61 123.5-96T477-840q75 0 141 28t115.5 76.5Q783-687 811.5-622T840-482q0 75-28.5 141t-78 115Q684-177 618-148.5T477-120Zm34-374 115 113q9 9 9 21.5t-9 21.5q-9 9-21 9t-21-9L460-460q-5-5-7-10.5t-2-11.5v-171q0-13 8.5-21.5T481-683q13 0 21.5 8.5T511-653v159Z" fill="#FFFFFF" transform="translate(37.0 57.0) scale(0.0229)"/></g><text x="80.0" y="53.0" fill="#e8d9d6" text-anchor="start" style="font-size:19px;font-weight:700;animation-delay:0.00s;" class="up" letter-spacing="1">ПУТЬ</text><path class="grow-y" style="animation-delay:.1s" d="M48 84 L48 266" fill="none" stroke="#522729" stroke-width="1"/><g class="pop" style="animation-delay:0.12s"><path d="M39 87 H57 V105 H39 Z" fill="#421f20"/><path d="M44.5 92.5 H51.5 V99.5 H44.5 Z" fill="#eb7074"/></g><text x="86.0" y="100.0" fill="#eb7074" text-anchor="start" style="font-size:12px;font-weight:600;animation-delay:0.12s;" class="fade" letter-spacing="1.2">2026</text><text x="86.0" y="128.0" fill="#e8d9d6" text-anchor="start" style="font-size:18px;font-weight:600;animation-delay:0.16s;" class="up">persona-gh</text><text x="86.0" y="150.0" fill="#b4aba7" text-anchor="start" style="font-size:14px;font-weight:400;animation-delay:0.20s;" class="fade-up">Открытый генератор профилей с одиннадцатью темами.</text><g class="pop" style="animation-delay:0.21s"><path d="M39 171 H57 V189 H39 Z" fill="#421f20"/><path d="M44.5 176.5 H51.5 V183.5 H44.5 Z" fill="#eb7074"/></g><text x="86.0" y="184.0" fill="#eb7074" text-anchor="start" style="font-size:12px;font-weight:600;animation-delay:0.21s;" class="fade" letter-spacing="1.2">2024</text><text x="86.0" y="212.0" fill="#e8d9d6" text-anchor="start" style="font-size:18px;font-weight:600;animation-delay:0.25s;" class="up">Фронтенд в продуктовой команде</text><text x="86.0" y="234.0" fill="#b4aba7" text-anchor="start" style="font-size:14px;font-weight:400;animation-delay:0.29s;" class="fade-up">Дизайн-системы и интерфейсы для тысяч людей.</text><g class="pop" style="animation-delay:0.30s"><path d="M39 255 H57 V273 H39 Z" fill="#421f20"/><path d="M44.5 260.5 H51.5 V267.5 H44.5 Z" fill="#eb7074"/></g><text x="86.0" y="268.0" fill="#eb7074" text-anchor="start" style="font-size:12px;font-weight:600;animation-delay:0.30s;" class="fade" letter-spacing="1.2">2021</text><text x="86.0" y="296.0" fill="#e8d9d6" text-anchor="start" style="font-size:18px;font-weight:600;animation-delay:0.34s;" class="up">Первый публичный проект</text><text x="86.0" y="318.0" fill="#b4aba7" text-anchor="start" style="font-size:14px;font-weight:400;animation-delay:0.38s;" class="fade-up">Маленькая утилита, из которой выросла привычка выпускать.</text></svg>

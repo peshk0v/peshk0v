@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="840" height="144" viewBox="0 0 840 144" role="img" aria-label="Как устроены одиннадцать тем"><title>Как устроены одиннадцать тем</title><style>text{font-family:'JetBrains Mono','Cascadia Mono','SFMono-Regular',Consolas,'Courier New',monospace}
+.up{animation:up .8s cubic-bezier(.05,.7,.1,1) both}
+.pop{animation:pop .5s cubic-bezier(.2,0,0,1) both}
+.fade{animation:fade .9s ease both}
+.fade-up{animation:fadeUp .9s cubic-bezier(.2,0,0,1) both}
+.grow{transform-box:fill-box;transform-origin:left center;animation:grow 1.1s cubic-bezier(.2,0,0,1) both}
+.grow-y{transform-box:fill-box;transform-origin:center bottom;animation:growY .9s cubic-bezier(.2,0,0,1) both}
+.wght{animation:wght 1.6s cubic-bezier(.2,0,0,1) .2s both}
+.spin{transform-box:fill-box;transform-origin:center;animation:spin 48s linear infinite}
+.spin-r{transform-box:fill-box;transform-origin:center;animation:spin 34s linear infinite reverse}
+.pulse{transform-box:fill-box;transform-origin:center;animation:pulse 3.6s ease-in-out infinite}
+.breathe{animation:breathe 2.4s ease-in-out infinite}
+.float{transform-box:fill-box;transform-origin:center;animation:float 6s ease-in-out infinite}
+.wave{animation:wave 2.4s linear infinite}
+.slide{animation:slide 3.2s cubic-bezier(.4,0,.2,1) infinite alternate}
+.blink{animation:blink 1s step-end infinite}
+@keyframes blink{50%{opacity:0}}
+@keyframes up{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+@keyframes fadeUp{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+@keyframes pop{from{opacity:0;transform:scale(.94)}to{opacity:1;transform:scale(1)}}
+@keyframes fade{from{opacity:0}to{opacity:1}}
+@keyframes grow{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+@keyframes growY{from{transform:scaleY(0)}to{transform:scaleY(1)}}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:.62}}
+@keyframes breathe{0%,100%{opacity:1}50%{opacity:.28}}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-4px)}}
+@keyframes wght{from{font-variation-settings:'ROND' 100,'wght' 400}to{font-variation-settings:'ROND' 100,'wght' 760}}
+@keyframes wave{from{transform:translateX(0)}to{transform:translateX(-48px)}}
+@keyframes slide{from{transform:translateX(0)}to{transform:translateX(10px)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style><defs><pattern id="crtPaper" width="4" height="4" patternUnits="userSpaceOnUse"><rect width="4" height="4" fill="#0D100F"/><rect width="4" height="1" fill="#e8d9d6" opacity="0.1"/></pattern><linearGradient id="crtBeam" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#eb7074" stop-opacity="0"/><stop offset=".5" stop-color="#eb7074" stop-opacity="0.2"/><stop offset="1" stop-color="#eb7074" stop-opacity="0"/></linearGradient></defs><g transform="translate(0 0)"><rect x="0" y="0" width="840" height="208" rx="0" fill="url(#crtPaper)"/><rect x="0.5" y="0.5" width="839" height="207" rx="0" fill="none" stroke="#99494b" stroke-width="1"/><path class="pop" style="animation-delay:0.00s" d="M30 28 H66 V64 H30 Z" fill="#421f20"/><g class="pop" style="animation-delay:0.05s"><path d="M180-120q-24 0-42-18t-18-42v-600q0-24 18-42t42-18h600q24 0 42 18t18 42v600q0 24-18 42t-42 18H180Zm127-159h215q12.75 0 21.38-8.68 8.62-8.67 8.62-21.5 0-12.82-8.62-21.32-8.63-8.5-21.38-8.5H307q-12.75 0-21.37 8.68-8.63 8.67-8.63 21.5 0 12.82 8.63 21.32 8.62 8.5 21.37 8.5Zm0-171h346q12.75 0 21.38-8.68 8.62-8.67 8.62-21.5 0-12.82-8.62-21.32-8.63-8.5-21.38-8.5H307q-12.75 0-21.37 8.68-8.63 8.67-8.63 21.5 0 12.82 8.63 21.32 8.62 8.5 21.37 8.5Zm0-171h346q12.75 0 21.38-8.68 8.62-8.67 8.62-21.5 0-12.82-8.62-21.32-8.63-8.5-21.38-8.5H307q-12.75 0-21.37 8.68-8.63 8.67-8.63 21.5 0 12.82 8.63 21.32 8.62 8.5 21.37 8.5Z" fill="#FFFFFF" transform="translate(37.0 57.0) scale(0.0229)"/></g><text x="80.0" y="53.0" fill="#e8d9d6" text-anchor="start" style="font-size:19px;font-weight:700;animation-delay:0.00s;" class="up" letter-spacing="1">МАТЕРИАЛЫ</text><g class="up" style="animation-delay:0.10s"><text x="28.0" y="111.0" fill="#b4aba7" text-anchor="start" style="font-size:12px;font-weight:600;" letter-spacing="1">2026</text><text x="102.0" y="111.0" fill="#e8d9d6" text-anchor="start" style="font-size:16px;font-weight:500;">Как устроены одиннадцать тем</text><path d="M654-658 263-267q-9 9-21 9t-21-9q-9-9-9-21t9-21l391-391H264q-12.75 0-21.37-8.68-8.63-8.67-8.63-21.5 0-12.82 8.63-21.32 8.62-8.5 21.37-8.5h420q12.75 0 21.38 8.62Q714-742.75 714-730v420q0 12.75-8.68 21.37-8.67 8.63-21.5 8.63-12.82 0-21.32-8.63-8.5-8.62-8.5-21.37v-348Z" fill="#eb7074" transform="translate(794.0 117.0) scale(0.0187)"/><path d="M28 143 H812" stroke="#522729" stroke-width="1" fill="none"/></g></g></svg>

@@ -10,17 +10,27 @@
   "order": [
     "hero",
     "about",
+    "now",
     "projects",
+    "links",
+    "quote",
     "stats",
     "socials",
     "wave",
     "buttons",
     "streak",
-    "stack"
+    "stack",
+    "levels",
+    "timeline"
   ],
   "hidden": [
     "stack",
-    "streak"
+    "streak",
+    "now",
+    "levels",
+    "timeline",
+    "links",
+    "quote"
   ],
   "hero": {
     "greeting": "Hi, I'm",
@@ -51,6 +61,90 @@
         "label": "Learning Rust & deepening my knowledge in Python, JavaScript, and system scripting"
       }
     ]
+  },
+  "now": {
+    "title": "Сейчас",
+    "items": [
+      {
+        "icon": "rocket_launch",
+        "label": "Делаю",
+        "text": "persona-gh и небольшие десктопные утилиты"
+      },
+      {
+        "icon": "school",
+        "label": "Учу",
+        "text": "Rust и моушн-дизайн"
+      },
+      {
+        "icon": "auto_stories",
+        "label": "Читаю",
+        "text": "Refactoring UI"
+      },
+      {
+        "icon": "schedule",
+        "label": "Часовой пояс",
+        "text": "UTC+3, отвечаю вечером"
+      }
+    ]
+  },
+  "levels": {
+    "title": "Компетенции",
+    "items": [
+      {
+        "icon": "code",
+        "label": "TypeScript",
+        "value": 90
+      },
+      {
+        "icon": "palette",
+        "label": "Дизайн-системы",
+        "value": 80
+      },
+      {
+        "icon": "terminal",
+        "label": "Rust",
+        "value": 55
+      }
+    ]
+  },
+  "timeline": {
+    "title": "Путь",
+    "items": [
+      {
+        "meta": "2026",
+        "label": "persona-gh",
+        "text": "Открытый генератор профилей с одиннадцатью темами."
+      },
+      {
+        "meta": "2024",
+        "label": "Фронтенд в продуктовой команде",
+        "text": "Дизайн-системы и интерфейсы для тысяч людей."
+      },
+      {
+        "meta": "2021",
+        "label": "Первый публичный проект",
+        "text": "Маленькая утилита, из которой выросла привычка выпускать."
+      }
+    ]
+  },
+  "links": {
+    "title": "Материалы",
+    "items": [
+      {
+        "meta": "2026",
+        "label": "Как устроены одиннадцать тем",
+        "url": "https://example.com"
+      },
+      {
+        "meta": "2025",
+        "label": "Карточки, которые переживают тёмную тему",
+        "url": "https://example.com"
+      }
+    ]
+  },
+  "quote": {
+    "text": "Сначала работает, потом правильно, потом быстро.",
+    "author": "Kent Beck"
   },
   "stack": {
     "title": "Tech stack",
@@ -97,7 +191,8 @@
       "Zapret-Zen",
       "Zapret-Mods",
       "persona-gh",
-      "Actify-rs"
+      "Actify-rs",
+      "open-dnevnik"
     ],
     "overrides": {
       "Zapret-Zen": {
@@ -111,6 +206,10 @@
       "Zapret-Mods-Patcher": {
         "text": "A portable TUI application for installing modifications for Zapret",
         "icon": "download"
+      },
+      "open-dnevnik": {
+        "text": "A free and open-source unofficial client for the Dnevnik.ru educational platform.",
+        "icon": "book_2"
       }
     },
     "empty": "No description yet.",
