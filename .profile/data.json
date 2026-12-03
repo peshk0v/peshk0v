@@ -1,17 +1,13 @@
 {
- "key": "80067a61",
- "stars": 50,
- "contributions": 375,
+ "key": "c7a6e845",
+ "stars": 51,
+ "contributions": 376,
  "repos": 8,
- "followers": 7,
+ "followers": 8,
  "languages": [
   [
    "Python",
    2079346
-  ],
-  [
-   "HTML",
-   35072
   ],
   [
    "CSS",
@@ -110,11 +106,15 @@
     "today": false
    },
    {
-    "c": 1,
+    "c": 2,
     "day": 2,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 3,
     "today": true
    },
-   null,
    null,
    null
   ]
@@ -130,7 +130,7 @@
    "url": "https://github.com/peshk0v/Zapret-Zen",
    "text": "Приложение для лёгкого обхода замедлений различных сервисов.",
    "fork": false,
-   "stars": 33,
+   "stars": 34,
    "language": "Python",
    "topics": [
     "arm",
@@ -188,11 +188,20 @@
    "text": "Config files for my GitHub profile.",
    "fork": false,
    "stars": 2,
-   "language": "HTML",
+   "language": null,
    "topics": [
     "config",
     "github-config"
    ]
+  },
+  {
+   "name": "open-dnevnik",
+   "url": "https://github.com/peshk0v/open-dnevnik",
+   "text": "Быстрый, чистый и свободный от трекеров клиент Дневник.ру в стиле Material 3 Expressive",
+   "fork": true,
+   "stars": 1,
+   "language": "Kotlin",
+   "topics": []
   },
   {
    "name": "Actify-rs",
@@ -210,15 +219,6 @@
    "fork": true,
    "stars": 1,
    "language": "JavaScript",
-   "topics": []
-  },
-  {
-   "name": "open-dnevnik",
-   "url": "https://github.com/peshk0v/open-dnevnik",
-   "text": "Быстрый, чистый и свободный от трекеров клиент Дневник.ру в стиле Material 3 Expressive",
-   "fork": true,
-   "stars": 0,
-   "language": "Kotlin",
    "topics": []
   }
  ]
