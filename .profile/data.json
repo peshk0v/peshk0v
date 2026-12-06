@@ -1,17 +1,21 @@
 {
- "key": "e5840251",
+ "key": "a83c4ed8",
  "stars": 55,
- "contributions": 393,
+ "contributions": 434,
  "repos": 8,
  "followers": 8,
  "languages": [
   [
    "Python",
-   2258618
+   2413247
+  ],
+  [
+   "Rust",
+   693308
   ],
   [
    "Lua",
-   155678
+   311356
   ],
   [
    "CSS",
@@ -19,43 +23,6 @@
   ]
  ],
  "days": [
-  [
-   {
-    "c": 0,
-    "day": 15,
-    "today": false
-   },
-   {
-    "c": 1,
-    "day": 16,
-    "today": false
-   },
-   {
-    "c": 0,
-    "day": 17,
-    "today": false
-   },
-   {
-    "c": 3,
-    "day": 18,
-    "today": false
-   },
-   {
-    "c": 0,
-    "day": 19,
-    "today": false
-   },
-   {
-    "c": 0,
-    "day": 20,
-    "today": false
-   },
-   {
-    "c": 0,
-    "day": 21,
-    "today": false
-   }
-  ],
   [
    {
     "c": 0,
@@ -120,19 +87,32 @@
     "today": false
    },
    {
-    "c": 0,
+    "c": 4,
     "day": 4,
     "today": false
    },
    {
-    "c": 0,
+    "c": 37,
     "day": 5,
-    "today": true
+    "today": false
    }
+  ],
+  [
+   {
+    "c": 0,
+    "day": 6,
+    "today": true
+   },
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
   ]
  ],
  "streak": {
-  "current": 0,
+  "current": 5,
   "longest": 11
  },
  "pins": [],
