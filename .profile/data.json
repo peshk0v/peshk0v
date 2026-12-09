@@ -1,17 +1,17 @@
 {
- "key": "dd7a5a35",
- "stars": 55,
- "contributions": 496,
+ "key": "51985ae9",
+ "stars": 56,
+ "contributions": 542,
  "repos": 8,
  "followers": 8,
  "languages": [
   [
    "Python",
-   2639286
+   2742787
   ],
   [
    "Rust",
-   768792
+   1274810
   ],
   [
    "Lua",
@@ -109,18 +109,22 @@
     "today": false
    },
    {
-    "c": 5,
+    "c": 46,
     "day": 8,
+    "today": false
+   },
+   {
+    "c": 5,
+    "day": 9,
     "today": true
    },
-   null,
    null,
    null,
    null
   ]
  ],
  "streak": {
-  "current": 8,
+  "current": 9,
   "longest": 11
  },
  "pins": [],
@@ -130,7 +134,7 @@
    "url": "https://github.com/peshk0v/Zapret-Zen",
    "text": "Приложение для лёгкого обхода замедлений различных сервисов.",
    "fork": false,
-   "stars": 38,
+   "stars": 39,
    "language": "Python",
    "topics": [
     "arm",
@@ -174,6 +178,15 @@
    "topics": []
   },
   {
+   "name": "persona-gh",
+   "url": "https://github.com/peshk0v/persona-gh",
+   "text": "Customizable multi-theme GitHub profile README generator with daily auto",
+   "fork": true,
+   "stars": 2,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
    "name": "Arch-Dotfiles",
    "url": "https://github.com/peshk0v/Arch-Dotfiles",
    "text": "",
@@ -210,15 +223,6 @@
    "fork": true,
    "stars": 1,
    "language": "Rust",
-   "topics": []
-  },
-  {
-   "name": "persona-gh",
-   "url": "https://github.com/peshk0v/persona-gh",
-   "text": "Customizable multi-theme GitHub profile README generator with daily auto",
-   "fork": true,
-   "stars": 1,
-   "language": "JavaScript",
    "topics": []
   }
  ]
