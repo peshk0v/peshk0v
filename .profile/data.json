@@ -1,7 +1,7 @@
 {
- "key": "f91566ef",
- "stars": 57,
- "contributions": 590,
+ "key": "54f5bcad",
+ "stars": 58,
+ "contributions": 592,
  "repos": 8,
  "followers": 9,
  "languages": [
@@ -99,11 +99,15 @@
   ],
   [
    {
-    "c": 0,
+    "c": 2,
     "day": 13,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 14,
     "today": true
    },
-   null,
    null,
    null,
    null,
@@ -112,7 +116,7 @@
   ]
  ],
  "streak": {
-  "current": 0,
+  "current": 1,
   "longest": 11
  },
  "pins": [],
@@ -122,7 +126,7 @@
    "url": "https://github.com/peshk0v/Zapret-Zen",
    "text": "Приложение для лёгкого обхода замедлений различных сервисов.",
    "fork": false,
-   "stars": 40,
+   "stars": 41,
    "language": "Python",
    "topics": [
     "arm",
