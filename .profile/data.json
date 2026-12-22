@@ -1,9 +1,9 @@
 {
- "key": "60b18689",
- "stars": 59,
- "contributions": 648,
+ "key": "56051507",
+ "stars": 61,
+ "contributions": 649,
  "repos": 8,
- "followers": 9,
+ "followers": 10,
  "languages": [
   [
    "Python",
@@ -106,9 +106,13 @@
    {
     "c": 0,
     "day": 21,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 22,
     "today": true
    },
-   null,
    null,
    null,
    null,
@@ -116,7 +120,7 @@
   ]
  ],
  "streak": {
-  "current": 1,
+  "current": 0,
   "longest": 15
  },
  "pins": [],
@@ -126,7 +130,7 @@
    "url": "https://github.com/peshk0v/Zapret-Zen",
    "text": "Приложение для лёгкого обхода замедлений различных сервисов.",
    "fork": false,
-   "stars": 42,
+   "stars": 43,
    "language": "Python",
    "topics": [
     "arm",
@@ -146,7 +150,7 @@
    "url": "https://github.com/peshk0v/Zapret-Mods",
    "text": "Полезные модификации для Zapret",
    "fork": false,
-   "stars": 10,
+   "stars": 11,
    "language": "Batchfile",
    "topics": [
     "mods",
