@@ -1,17 +1,17 @@
 {
- "key": "9f1b5edc",
+ "key": "644efaf0",
  "stars": 61,
- "contributions": 650,
+ "contributions": 688,
  "repos": 8,
  "followers": 10,
  "languages": [
   [
    "Python",
-   2924042
+   3188069
   ],
   [
    "Rust",
-   1860067
+   1964732
   ],
   [
    "Lua",
@@ -119,11 +119,15 @@
     "today": false
    },
    {
-    "c": 1,
+    "c": 39,
     "day": 24,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 25,
     "today": true
    },
-   null,
    null
   ]
  ],
