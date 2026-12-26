@@ -1,17 +1,17 @@
 {
- "key": "644efaf0",
- "stars": 61,
- "contributions": 688,
+ "key": "5aff4514",
+ "stars": 62,
+ "contributions": 706,
  "repos": 8,
  "followers": 10,
  "languages": [
   [
    "Python",
-   3188069
+   2560592
   ],
   [
    "Rust",
-   1964732
+   1961048
   ],
   [
    "Lua",
@@ -124,15 +124,19 @@
     "today": false
    },
    {
-    "c": 0,
+    "c": 18,
     "day": 25,
-    "today": true
+    "today": false
    },
-   null
+   {
+    "c": 0,
+    "day": 26,
+    "today": true
+   }
   ]
  ],
  "streak": {
-  "current": 1,
+  "current": 2,
   "longest": 15
  },
  "pins": [],
@@ -162,7 +166,7 @@
    "url": "https://github.com/peshk0v/Zapret-Mods",
    "text": "Полезные модификации для Zapret",
    "fork": false,
-   "stars": 11,
+   "stars": 12,
    "language": "Batchfile",
    "topics": [
     "mods",
