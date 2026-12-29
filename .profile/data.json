@@ -1,21 +1,25 @@
 {
- "key": "e30bd6f8",
+ "key": "e9e71988",
  "stars": 64,
- "contributions": 791,
- "repos": 8,
+ "contributions": 829,
+ "repos": 9,
  "followers": 11,
  "languages": [
   [
    "Python",
-   3092741
+   3191271
   ],
   [
    "Rust",
-   1985720
+   2039612
   ],
   [
    "Lua",
    1329472
+  ],
+  [
+   "Ruby",
+   3046
   ],
   [
    "CSS",
@@ -104,11 +108,15 @@
     "today": false
    },
    {
-    "c": 35,
+    "c": 66,
     "day": 28,
+    "today": false
+   },
+   {
+    "c": 7,
+    "day": 29,
     "today": true
    },
-   null,
    null,
    null,
    null,
@@ -116,7 +124,7 @@
   ]
  ],
  "streak": {
-  "current": 5,
+  "current": 6,
   "longest": 15
  },
  "pins": [],
@@ -131,14 +139,14 @@
    "topics": [
     "arm",
     "discord",
-    "dns-bypass",
     "dpi-bypass",
     "telegram",
-    "tg-ws-proxy",
-    "ui",
     "windivert",
     "windows",
-    "x64"
+    "x64",
+    "youtube",
+    "zapret",
+    "zapret-discord-youtube"
    ]
   },
   {
@@ -215,6 +223,15 @@
    "fork": true,
    "stars": 1,
    "language": "Rust",
+   "topics": []
+  },
+  {
+   "name": "homebrew-tap",
+   "url": "https://github.com/peshk0v/homebrew-tap",
+   "text": "Homebrew catalog for peshkov development group projects.",
+   "fork": false,
+   "stars": 0,
+   "language": "Ruby",
    "topics": []
   }
  ]
