@@ -1,17 +1,17 @@
 {
- "key": "e9e71988",
- "stars": 64,
- "contributions": 829,
+ "key": "7fb1095c",
+ "stars": 66,
+ "contributions": 855,
  "repos": 9,
  "followers": 11,
  "languages": [
   [
    "Python",
-   3191271
+   3280824
   ],
   [
    "Rust",
-   2039612
+   2047953
   ],
   [
    "Lua",
@@ -19,7 +19,7 @@
   ],
   [
    "Ruby",
-   3046
+   6515
   ],
   [
    "CSS",
@@ -113,18 +113,22 @@
     "today": false
    },
    {
-    "c": 7,
+    "c": 26,
     "day": 29,
+    "today": false
+   },
+   {
+    "c": 7,
+    "day": 30,
     "today": true
    },
-   null,
    null,
    null,
    null
   ]
  ],
  "streak": {
-  "current": 6,
+  "current": 7,
   "longest": 15
  },
  "pins": [],
@@ -134,7 +138,7 @@
    "url": "https://github.com/peshk0v/Zapret-Zen",
    "text": "Приложение для лёгкого обхода замедлений различных сервисов.",
    "fork": false,
-   "stars": 45,
+   "stars": 46,
    "language": "Python",
    "topics": [
     "arm",
@@ -208,6 +212,15 @@
    ]
   },
   {
+   "name": "homebrew-tap",
+   "url": "https://github.com/peshk0v/homebrew-tap",
+   "text": "Homebrew catalog for peshkov development group projects.",
+   "fork": false,
+   "stars": 1,
+   "language": "Ruby",
+   "topics": []
+  },
+  {
    "name": "open-dnevnik",
    "url": "https://github.com/peshk0v/open-dnevnik",
    "text": "Быстрый, чистый и свободный от трекеров клиент Дневник.ру в стиле Material 3 Expressive",
@@ -223,15 +236,6 @@
    "fork": true,
    "stars": 1,
    "language": "Rust",
-   "topics": []
-  },
-  {
-   "name": "homebrew-tap",
-   "url": "https://github.com/peshk0v/homebrew-tap",
-   "text": "Homebrew catalog for peshkov development group projects.",
-   "fork": false,
-   "stars": 0,
-   "language": "Ruby",
    "topics": []
   }
  ]
