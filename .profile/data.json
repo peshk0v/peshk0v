@@ -1,17 +1,17 @@
 {
- "key": "7fb1095c",
- "stars": 66,
- "contributions": 855,
- "repos": 9,
+ "key": "aa7d23bb",
+ "stars": 67,
+ "contributions": 860,
+ "repos": 10,
  "followers": 11,
  "languages": [
   [
    "Python",
-   3280824
+   3324671
   ],
   [
    "Rust",
-   2047953
+   2061924
   ],
   [
    "Lua",
@@ -19,7 +19,7 @@
   ],
   [
    "Ruby",
-   6515
+   9704
   ],
   [
    "CSS",
@@ -118,11 +118,15 @@
     "today": false
    },
    {
-    "c": 7,
+    "c": 12,
     "day": 30,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 31,
     "today": true
    },
-   null,
    null,
    null
   ]
@@ -138,7 +142,7 @@
    "url": "https://github.com/peshk0v/Zapret-Zen",
    "text": "Приложение для лёгкого обхода замедлений различных сервисов.",
    "fork": false,
-   "stars": 46,
+   "stars": 47,
    "language": "Python",
    "topics": [
     "arm",
@@ -236,6 +240,15 @@
    "fork": true,
    "stars": 1,
    "language": "Rust",
+   "topics": []
+  },
+  {
+   "name": "homebrew-zapret-zen",
+   "url": "https://github.com/peshk0v/homebrew-zapret-zen",
+   "text": "Homebrew tap for Zapret-Zen",
+   "fork": false,
+   "stars": 0,
+   "language": "Python",
    "topics": []
   }
  ]
