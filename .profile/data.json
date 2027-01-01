@@ -1,8 +1,8 @@
 {
- "key": "aa7d23bb",
- "stars": 67,
- "contributions": 860,
- "repos": 10,
+ "key": "e82a000f",
+ "stars": 66,
+ "contributions": 854,
+ "repos": 9,
  "followers": 11,
  "languages": [
   [
@@ -16,10 +16,6 @@
   [
    "Lua",
    1329472
-  ],
-  [
-   "Ruby",
-   9704
   ],
   [
    "CSS",
@@ -108,31 +104,35 @@
     "today": false
    },
    {
-    "c": 66,
+    "c": 63,
     "day": 28,
     "today": false
    },
    {
-    "c": 26,
+    "c": 25,
     "day": 29,
     "today": false
    },
    {
-    "c": 12,
+    "c": 9,
     "day": 30,
     "today": false
    },
    {
-    "c": 0,
+    "c": 1,
     "day": 31,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 1,
     "today": true
    },
-   null,
    null
   ]
  ],
  "streak": {
-  "current": 7,
+  "current": 8,
   "longest": 15
  },
  "pins": [],
@@ -214,15 +214,6 @@
     "config",
     "github-config"
    ]
-  },
-  {
-   "name": "homebrew-tap",
-   "url": "https://github.com/peshk0v/homebrew-tap",
-   "text": "Homebrew catalog for peshkov development group projects.",
-   "fork": false,
-   "stars": 1,
-   "language": "Ruby",
-   "topics": []
   },
   {
    "name": "open-dnevnik",
