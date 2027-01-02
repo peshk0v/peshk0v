@@ -1,21 +1,29 @@
 {
- "key": "e82a000f",
- "stars": 66,
- "contributions": 854,
+ "key": "9037df4c",
+ "stars": 69,
+ "contributions": 906,
  "repos": 9,
- "followers": 11,
+ "followers": 12,
  "languages": [
   [
    "Python",
-   3324671
+   3973689
   ],
   [
    "Rust",
-   2061924
+   2332802
   ],
   [
    "Lua",
    1329472
+  ],
+  [
+   "Ruby",
+   6036
+  ],
+  [
+   "C",
+   5671
   ],
   [
    "CSS",
@@ -114,25 +122,29 @@
     "today": false
    },
    {
-    "c": 9,
+    "c": 23,
     "day": 30,
     "today": false
    },
    {
-    "c": 1,
+    "c": 23,
     "day": 31,
     "today": false
    },
    {
-    "c": 0,
+    "c": 15,
     "day": 1,
-    "today": true
+    "today": false
    },
-   null
+   {
+    "c": 1,
+    "day": 2,
+    "today": true
+   }
   ]
  ],
  "streak": {
-  "current": 8,
+  "current": 10,
   "longest": 15
  },
  "pins": [],
@@ -142,7 +154,7 @@
    "url": "https://github.com/peshk0v/Zapret-Zen",
    "text": "Приложение для лёгкого обхода замедлений различных сервисов.",
    "fork": false,
-   "stars": 47,
+   "stars": 49,
    "language": "Python",
    "topics": [
     "arm",
@@ -186,6 +198,18 @@
    "topics": []
   },
   {
+   "name": "peshk0v",
+   "url": "https://github.com/peshk0v/peshk0v",
+   "text": "Config files for my GitHub profile.",
+   "fork": false,
+   "stars": 3,
+   "language": null,
+   "topics": [
+    "config",
+    "github-config"
+   ]
+  },
+  {
    "name": "persona-gh",
    "url": "https://github.com/peshk0v/persona-gh",
    "text": "Customizable multi-theme GitHub profile README generator with daily auto",
@@ -202,18 +226,6 @@
    "stars": 2,
    "language": "Shell",
    "topics": []
-  },
-  {
-   "name": "peshk0v",
-   "url": "https://github.com/peshk0v/peshk0v",
-   "text": "Config files for my GitHub profile.",
-   "fork": false,
-   "stars": 2,
-   "language": null,
-   "topics": [
-    "config",
-    "github-config"
-   ]
   },
   {
    "name": "open-dnevnik",
